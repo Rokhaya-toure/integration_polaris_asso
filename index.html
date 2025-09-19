@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alone NGO</title>
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-regular-rounded/css/uicons-regular-rounded.css">
+
+
+</head>
+
+<body class="bg-gray-100">
+
+  <!-- ===== HEADER ===== -->
+ <header class="w-full">
+  <!-- Top bar -->
+  <div
+    class="h-12 w-11/12 mx-auto mt-4 bg-[#d0deca] flex flex-wrap
+           items-center justify-between px-4 sm:px-6 md:px-10 shadow text-sm">
+    <p class="flex items-center gap-2 text-orange-600 font-medium">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+           stroke-width="1.5" stroke="currentColor"
+           class="w-5 h-5 shrink-0">
+        <path stroke-linecap="round" stroke-linejoin="round"
+          d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
+      </svg>
+      Phone No:<span class="text-green-900">(+42)348 952 11</span>
+    </p>
+
+    <ul class="flex items-center gap-3 mt-2 sm:mt-0">
+      <li class="text-red-500 font-medium">Follow Us :</li>
+      <li><img src="./assets/faceboock.png" alt="facebook" class="h-5 w-5 sm:h-6 sm:w-6"></li>
+      <li><img src="./assets/twitter.png" alt="twitter" class="h-5 w-5 sm:h-6 sm:w-6"></li>
+      <li><img src="./assets/youtube.png" alt="youtube" class="h-5 w-5 sm:h-6 sm:w-6"></li>
+      <li><img src="./assets/instagrame.png" alt="instagram" class="h-5 w-5 sm:h-6 sm:w-6"></li>
+      <li><img src="./assets/link.png" alt="linkedin" class="h-6 w-6 sm:h-8 sm:w-8"></li>
+    </ul>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="w-11/12 mx-auto mt-2 px-4 sm:px-6 md:px-10">
+    <div class="flex items-center justify-between py-3">
+      
+      <img src="./assets/imgi_1_cts-logo.png" alt="Logo" class="w-32 sm:w-40">
+
+      
+      <button id="menu-btn"
+              class="lg:hidden p-2 text-green-900 focus:outline-none focus:ring-2 focus:ring-orange-500">
+        
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+             stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round"
+                d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+
+      <!-- Menu horizontal (desktop) -->
+      <ul id="menu"
+          class="hidden lg:flex items-center gap-6 font-medium">
+        <li><a href="#" class="hover:text-orange-600 text-green-900">HOME <span class="hover:text-orange-600 text-sm">&#9662;</span></a></li>
+        <li><a href="#" class=" hover:text-orange-600 text-green-900">
+           PAGES <span class="hover:text-orange-600 text-sm">&#9662;</span> </a></li>
+        <li><a href="#" class="hover:text-orange-600 text-green-900">BLOG <span class="hover:text-orange-600 text-sm">&#9662;</span></a></li>
+        <li><a href="#" class="hover:text-orange-600 text-green-900">CAUSES <span class="hover:text-orange-600 text-sm">&#9662;</span></a></li>
+        <li><a href="#" class="hover:text-orange-600 text-green-900">CONTACT <span class="hover:text-orange-600 text-sm">&#9662;</span></a></li>
+        <li>
+          <div class="relative inline-block">
+            <button
+              class="relative bg-orange-500 text-white p-2 rounded-lg flex items-center justify-center hover:bg-orange-600">
+              <img src="./assets/shoping.svg" alt="" class="w-5 h-5 invert hue-rotate-90">
+            </button>
+            <span class="absolute -top-2 -right-2 bg-red-500 text-white text-xs rounded-full px-2">0</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Menu mobile (caché/affiché au clic) -->
+    <ul id="mobile-menu"
+        class="hidden flex-col gap-3 font-medium lg:hidden border-t border-gray-200 pt-3">
+      <li><a href="#" class="hover:text-orange-600 text-green-900">HOME</a></li>
+      <li><a href="#" class="hover:text-orange-600 text-green-900">PAGES</a></li>
+      <li><a href="#" class="hover:text-orange-600 text-green-900">BLOG</a></li>
+      <li><a href="#" class="hover:text-orange-600 text-green-900">CAUSES</a></li>
+      <li><a href="#" class="hover:text-orange-600 text-green-900">CONTACT</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+
+
+  <div class="relative  py-40 h-[500px] bg-cover bg-center w-11/12 mx-auto bg-[url(./assets/imgi_81_cts-slider.jpg)]">
+    <!-- Overlay pour foncer l'image -->
+    <!--    <div class="absolute inset-0 bg-pink-900 bg-opacity-70"></div>-->
+
+    <!-- Contenu centré -->
+    <div class="relative z-10 flex flex-col items-center justify-center h-full text-center text-white px-4">
+      <p class="text-sm mb-2">Raise Your Hand</p>
+      <h1 class="text-3xl sm:text-5xl mb-4">
+        We Help All People In Need <br>
+        <span class="text-4xl sm:text-6xl font-bold">Around The World</span>
+      </h1>
+      <p class="text-base sm:text-sm max-w-xl mb-6">
+        From providing food, shelter, and medical aid to supporting education and disaster relief,
+        we work tirelessly to uplift lives and restore hope across borders.
+      </p>
+      <button class="bg-emerald-700 text-white py-2 px-6">
+        DONATE NOW
+      </button>
+    </div>
+  </div>
+<!-- ---------signature------ -->
+  <section class="w-11/12 mx-auto py-16">
+  
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+  
+      <div class="flex justify-end">
+        <p class="text-3xl leading-snug text-end">
+          We Work in More Than <br>
+          <span class="text-orange-500">7k Countries</span> To <br>
+          <span class="text-gray-900 font-bold"> Strengthen Civic Space </span>
+        </p>
+      </div>
+
+      
+      <div>
+        <p class="text-gray-600 mb-4">
+          Empowering communities worldwide by protecting human rights, promoting free expression,
+          and supporting active citizen participation. Our work helps ensure that civil society
+          can thrive, speak freely, and shape their own future.
+        </p>
+        
+        <img src="assets/imgi_10_cts-signature.png">
+      </div>
+    </div>
+
+    
+    <h3 class="text-3xl font-semibold font-[Open_Sans] text-center mb-8">
+      Sustainable Development Goals
+    </h3>
+
+    
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-6 text-center gap-1">
+      <div class="bg-green-100 p-6 rounded-lg">
+        <img src="./assets/nopoverty.svg" alt="No Poverty" class="mx-auto mb-4 w-14 h-12">
+        <p class="font-medium">No Poverty</p>
+      </div>
+      <div class="bg-green-100 p-6 rounded-lg">
+        <img src="./assets/quality.svg" alt="Quality Education" class="mx-auto mb-4 w-14 h-12">
+        <p class="font-medium">Quality Education</p>
+      </div>
+      <div class="bg-green-100 p-6 rounded-lg">
+        <img src="./assets/cleanwather.svg" alt="Clean Water" class="mx-auto mb-4 w-14 h-12">
+        <p class="font-medium">Clean Water<br>and Save Life</p>
+      </div>
+      <div class="bg-green-100 p-6 rounded-lg">
+        <img src="./assets/boite.svg" alt="Good Health" class="mx-auto mb-4 w-14 h-12">
+        <p class="font-medium">Good Health<br>and Care</p>
+      </div>
+      <div class="bg-green-100 p-6 rounded-lg">
+        <img src="./assets/partenership.svg" alt="Partnerships" class="mx-auto mb-4 w-14 h-12">
+        <p class="font-medium">Partnerships<br>For the Goals</p>
+      </div>
+      <div class="bg-green-100 p-6 rounded-lg">
+        <img src="./assets/burger.svg" alt="Zero Hunger" class="mx-auto mb-4 w-14 h-12">
+        <p class="font-medium">Zero Hunger</p>
+      </div>
+    </div>
+  </section>
+  <!-- --------video----- -->
+
+
+  <section class="w-11/12 mx-auto py-16 grid md:grid-cols-3 gap-8 items-center">
+    <!-- Texte -->
+    <div class="bg-green-100 p-2 md:col-span-1">
+      <div class="bg-green-100 border-4 border-white p-6">
+        <h3 class="text-2xl ">Help is </h3>
+        <h2 class="text-3xl font-bold font-mono mb-3"> Our Goal</h2>
+        <p class="text-gray-600 mb-6 ">
+          At the heart of everything we do <br>
+          is a simple mission: to help those in need.
+        </p>
+        <p class="text-gray-600 mb-6">
+          Whether it’s providing food, shelter, <br>education, or emergency aid, we strive to <br> bring relief,
+          hope, and lasting change to <br> individuals and communities around the world.
+        </p>
+        <button class="bg-green-800 text-white font-medium px-5 py-2">MORE ABOUT</button>
+      </div>
+    </div>
+
+    <!-- Vidéo ou image avec bouton lecture -->
+    <div class="relative  md:col-span-2">
+      <img src="assets/imgi_11_cts-bg-video.jpg" alt="Video Thumbnail" class="rounded-lg shadow-lg w-full h-auto">
+      <div class="absolute inset-0 flex items-center justify-center">
+
+        <button class="bg-orange-500 text-white p-4 rounded-full hover:bg-orange-600">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+            <path d="M8 5v14l11-7z" />
+          </svg>
+        </button>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section class="bg-green-100 py-12 w-11/12 mx-auto">
+    <div class="grid grid-cols-1 sm:grid-cols-4 gap-8 items-center text-center sm:text-left ml-4">
+
+      <!-- Texte principal -->
+      <div>
+        <h2 class="text-2xl font-semibold mb-2">
+          Let's Change The <br> <span class="font-bold">World With Humanity</span>
+        </h2>
+        <p class="text-orange-500 mb-10">Delivering help and hope to children</p>
+      </div>
+
+      <!-- Project Stat -->
+      <div class="flex justify-center items-center">
+        <i class="fi fi-rr-hand-holding-heart text-4xl text-green-800"></i>
+        <div class="mx-3">
+          <h3 class="text-3xl font-bold">5960</h3>
+          <p class="text-orange-500 font-medium">Completed Projects</p>
+        </div>
+      </div>
+
+      <!-- People Helped -->
+      <div class="flex justify-center items-center">
+        <i class="fi fi-rr-users-alt text-4xl text-green-800"></i>
+        <div class="mx-3">
+          <h3 class="text-3xl font-bold">3719</h3>
+          <p class="text-orange-500 font-medium">People We Helped</p>
+        </div>
+      </div>
+
+      <!-- Awards -->
+      <div class="flex justify-center items-center">
+        <i class="fi fi-rr-badge-check text-4xl text-green-800"></i>
+        <div class="mx-3">
+          <h3 class="text-3xl font-bold">569</h3>
+          <p class="text-orange-500 font-medium">Awards Achieved</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+<!-- ------mission card----- -->
+  <section class="w-4/5 mx-auto py-6 text-center">
+    
+    <p class="text-gray-600 text-sm mb-2">We Are In A Mission</p>
+    <h2 class="text-3xl font-bold mb-12">
+      <span class="font-bold">Explore Our</span>
+      <span class="text-gray-900 font-mono">Latest Causes</span>
+    </h2>
+
+    <!-- Cartes causes -->
+    <div class="grid md:grid-cols-3 gap-10 place-items-center">
+
+      <!-- Carte -->
+      <div class="w-full max-w-md border bg-white shadow hover:shadow-lg transition">
+        <div class="relative">
+          <img src="./assets/imgi_15_give-15-300x200.jpg" alt="Donation Image"
+            class="rounded-t-lg w-full h-56 object-cover">
+          <div class="absolute inset-0 bg-blue-600 opacity-30 rounded-t-lg"></div>
+        </div>
+          
+        <div class="p-6 text-left">
+          <h3 class="text-lg font-semibold mb-2">Your Small Donation Can Change a Life</h3>
+          <p class="text-sm text-orange-500 flex items-center gap-2 mb-2">
+            <i class="fi fi-rr-calendar"></i> February 14, 2025
+          </p>
+
+          <!-- Bloc aligné horizontalement -->
+          <div class="flex items-center justify-between mt-4">
+            <div>
+              <p class="text-2xl font-bold leading-tight">$120,000</p>
+              <p class="text-blue-600 text-sm">Donation Needed</p>
+            </div>
+            <button class="text-white px-2 py-1 bg-orange-500 rounded-lg">
+              <i class="fi fi-rr-heart text-xl"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Carte 2 -->
+      <div class="w-full max-w-md border bg-white shadow hover:shadow-lg transition">
+        <div class="relative">
+          <img src="./assets/imgi_16_give-1-300x200.jpg" alt="Donation Image"
+            class="rounded-t-lg w-full h-56 object-cover">
+          <div class="absolute inset-0 bg-blue-500 opacity-30 rounded-t-lg"></div>
+        </div>
+        <div class="p-6 text-left">
+          <h3 class="text-lg font-semibold mb-2">A New Album by Rebecca: Help poor people</h3>
+          <p class="text-sm text-orange-500 flex items-center gap-2 mb-2">
+            <i class="fi fi-rr-calendar"></i> February 14, 2025
+          </p>
+
+          <!-- Ligne alignée -->
+          <div class="flex items-center justify-between mt-4">
+            <div>
+              <p class="text-2xl font-bold leading-tight">$50,000</p>
+              <p class="text-blue-600 text-sm">Donation Needed</p>
+            </div>
+            <button class="text-white px-2 py-1 bg-orange-500 rounded-lg">
+              <i class="fi fi-rr-heart text-xl"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Carte 3 -->
+      <div class="w-full max-w-md border bg-white shadow hover:shadow-lg transition">
+        <div class="relative">
+          <img src="./assets/imgi_17_sw-post-5-min-300x200.jpg" alt="Donation Image"
+            class="rounded-t-lg w-full h-56 object-cover">
+          <div class="absolute inset-0 bg-blue-500 opacity-40 rounded-t-lg"></div>
+        </div>
+        <div class="p-6 text-left">
+          <h3 class="text-lg font-semibold mb-2">South African Pre Primary School Build</h3>
+          <p class="text-sm text-orange-500 flex items-center gap-2 mb-2">
+            <i class="fi fi-rr-calendar"></i> February 14, 2025
+          </p>
+
+          <!-- Ligne alignée -->
+          <div class="flex items-center justify-between mt-4">
+            <div>
+              <p class="text-2xl font-bold leading-tight">$32,000</p>
+              <p class="text-blue-600 text-sm">Donation Needed</p>
+            </div>
+            <button class="text-white px-2 py-1 bg-orange-500 rounded-lg">
+              <i class="fi fi-rr-heart text-xl"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bouton -->
+    <div class="mt-12">
+      <button class="bg-green-800 text-white px-6 py-2 font-semibold hover:bg-green-900 transition">
+        MORE CAUSES
+      </button>
+    </div>
+  </section>
+
+
+
+
+
+  <section>
+    <div
+      class="relative  py-40 h-[500px] bg-cover bg-center w-11/12 mx-auto bg-[url(./assets/imgi_83_cts-bg-dona.jpg)]">
+      <!-- Overlay pour foncer l'image -->
+      <!--    <div class="absolute inset-0 bg-pink-900 bg-opacity-70"></div>-->
+
+      <!-- Contenu centré -->
+      <div class="relative z-10 flex flex-col items-center justify-center h-full text-center text-white px-4">
+        <p class="text-sm mb-2">let's Begin More</p>
+        <h1 class="text-3xl sm:text-5xl font-semibold mb-4">
+          Welcome to Alone NGO Charty Organization <br>Helping Poor Community.
+
+        </h1>
+        <p class="text-base sm:text-lg max-w-xl mb-6">
+          Delivering help abd hope to children
+        </p>
+        <div class="flex gap-6">
+          <button class="bg-emerald-700 text-white font-semibold py-2 px-10">
+            DONATE NOW
+          </button>
+          <button class="border-2 border-white py-2 px-3">
+            APPLY FOR VOLUNTEER
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <section class="w-11/12 mx-auto py-16 text-center">
+    <p class="text-gray-600 text-sm mb-2">We Are In A Mission</p>
+    <h2 class="text-3xl font-bold mb-12">Product Shop</h2>
+
+    <!-- Produits -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+      <!-- Produit 1 -->
+      <div class="bg-white shadow rounded-lg overflow-hidden border border-gray-200">
+        <div class="relative">
+          <img src="./assets/imgi_22_hand-painted-ceramic-mug-min-300x300.jpg" alt="Reusable Collection"
+            class="w-full h-48 object-cover">
+          <span
+            class="absolute top-2 left-2 bg-red-500 text-white flex justify-center items-center text-xs w-10 h-10 rounded-full">Sale
+            !</span>
+        </div>
+        <div class="p-4 text-left text-center">
+          <h3 class="font-semibold mb-1">Reusable Collection</h3>
+          <p class="text-orange-500 font-bold mb-2">£25.00</p>
+          <div class="border-t border-gray-200 px-4 py-3 text-center">
+            <p class="text-sm text-gray-500">Handmade</p>
+
+          </div>
+          <!-- <p class="text-sm text-gray-500">Handmade</p> -->
+        </div>
+      </div>
+
+      <!-- Produit 2 -->
+      <div class="bg-white shadow rounded-lg overflow-hidden">
+        <div class="relative">
+          <img src="./assets/imgi_23_fair-trade-coffee-beans-min-300x300.jpg" alt="Coffee Beans"
+            class="w-full h-48 object-cover">
+          <span
+            class="absolute top-2 left-2 bg-orange-500 text-white text-xs px-2 py-1 w-10 h-10 flex justify-center items-center rounded rounded-full">Sale!</span>
+        </div>
+        <div class="p-4 text-left text-center">
+          <h3 class="font-semibold mb-1">Fair-Trade Coffee Beans</h3>
+          <p class="text-orange-500 font-bold mb-2"> <span class="line-through text-black">£20.00</span> £18.00</p>
+          <div class="border-t border-gray-200 px-4 py-3 text-center">
+            <p class="text-sm text-gray-500">Eco-Friendly</p>
+
+          </div>
+          <!-- <p class="text-sm text-gray-500">Eco-Friendly</p> -->
+        </div>
+      </div>
+
+      <!-- Produit 3 -->
+      <div class="bg-white shadow rounded-lg overflow-hidden">
+        <img src="./assets/imgi_126_aloe-vera-eco-hand-soap-min-600x600.jpg" alt="Aloe Vera Soap"
+          class="w-full h-48 object-cover">
+        <div class="p-4 text-left text-center">
+          <h3 class="font-semibold mb-1">Aloe Vera Detox Hand Soap</h3>
+          <p class="text-orange-500 font-bold mb-2">£12.00</p>
+          <div class="border-t border-gray-200 px-4 py-3 text-center">
+            <p class="text-sm text-gray-500">Natural</p>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Produit 4 -->
+      <div class="bg-white shadow rounded-lg overflow-hidden">
+        <img src="./assets/imgi_130_natural-lip-balm-min-600x600.jpg" alt="Natural Lip Balm"
+          class="w-full h-48 object-cover">
+        <div class="p-4 text-left text-center">
+          <h3 class="font-semibold mb-1">Natural Lip Balm</h3>
+          <p class="text-orange-500 font-bold mb-2">£9.00</p>
+          <div class="border-t border-gray-200 px-4 py-3 text-center">
+            <p class="text-sm text-gray-500">Natural</p>
+
+          </div>
+
+        
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="w-11/12 mx-auto py-16 text-center">
+
+    <div class="bg-green-50 py-8">
+      <div class="max-w-6xl mx-auto flex flex-wrap justify-between items-center gap-6 px-4">
+        <img src="./assets/imgi_25_cts-icon-2.png" class="h-20 filter brightness-50" alt="Logo 1">
+        <img src="./assets/imgi_26_cts-icon-3.png" alt="Logo 2" class="h-20 filter brightness-50">
+        <img src="./assets/imgi_27_cts-icon-4.png" alt="Logo 3" class="h-20 filter brightness-50">
+        <img src="./assets/imgi_28_cts-icon-5.png" alt="Logo 4" class="h-20 filter brightness-50">
+        <img src="./assets/imgi_24_cts-icon-1.png" alt="Logo 5" class="h-20 filter brightness-50">
+      </div>
+    </div>
+  </section>
+
+
+
+  <section class="w-11/12 mx-auto py-16">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+
+  
+      <div class="text-left">
+        <p class="uppercase text-sm text-gray-500 tracking-widest">We Are In A Mission</p>
+        <h2 class="text-3xl font-semibold mt-2 mb-4">
+          Explore Our <br> Upcoming Events
+        </h2>
+        <button class="bg-green-700 text-white px-5 py-2 mt-4 rounded hover:bg-green-800 text-sm">
+          More Events
+        </button>
+      </div>
+
+    
+      <div class="md:col-span-2 space-y-6">
+
+        <!-- Event 1 -->
+        <div class="flex gap-4 text-left">
+          <img src="./assets/imgi_151_give-17.jpg" alt="Event 1" class="w-28 h-28 object-cover rounded">
+          <div>
+            <p class="text-sm text-gray-500">Children, Helping</p>
+            <h3 class="text-lg font-semibold text-gray-800">
+              Use Hashtags To Support Online
+            </h3>
+            <div class="mt-2 text-sm">
+              <span class="text-gray-500">Event in </span>
+              <span class="text-red-500">United States</span>
+              <span class="ml-4 text-gray-500">Date: </span>
+              <span class="text-red-500">07 Mar 2025</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 2 -->
+        <div class="flex gap-4 text-left">
+          <img src="./assets/imgi_154_give-5-600x400.jpg" alt="Event 2" class="w-28 h-28 object-cover rounded">
+          <div>
+            <p class="text-sm text-gray-500">Children, Donation</p>
+            <h3 class="text-lg font-semibold text-gray-800">
+              Use Hashtags To Support Online
+            </h3>
+            <div class="mt-2 text-sm">
+              <span class="text-gray-500">Event in </span>
+              <span class="text-red-500">United States</span>
+              <span class="ml-4 text-gray-500">Date: </span>
+              <span class="text-red-500">06 Oct 2025</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+ <!-- ----------poche----- -->
+ <section
+  class="relative w-11/12 mx-auto py-12 sm:py-16 md:py-20 bg-cover bg-center
+         bg-[url('./assets/poche.jpg')]">
+  <!-- Titre -->
+  <div class="mb-8 sm:mb-10 lg:mb-12 lg:ml-32 xl:ml-64 px-4">
+    <p class="text-xs sm:text-sm text-gray-500">We Are In A Mission</p>
+    <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-800">
+      What <span class="text-black">Clients</span><br />
+      <span class="font-normal">Says About Performance</span>
+    </h2>
+  </div>
+
+  <!-- Citation + flèches -->
+  <div
+    class="flex flex-col lg:flex-row items-start lg:items-center gap-4 sm:gap-6
+           px-4 lg:ml-32 xl:ml-64">
+    <img src="assets/guillemet.svg"
+         alt="quote icon"
+         class="invert hue-rotate-90 h-12 w-16 sm:h-16 sm:w-24 lg:h-20 lg:w-28">
+    <p class="text-base sm:text-lg md:text-xl italic text-gray-700 leading-relaxed flex-1">
+      “This charity is doing amazing work in rural areas where help is
+      often overlooked. I'm proud to support their mission to lift
+      families out of poverty with dignity and care.”
+    </p>
+
+    <div class="flex gap-3 mt-4 lg:mt-0">
+      <button aria-label="Précédent"
+        class="w-8 h-8 sm:w-10 sm:h-10 rounded bg-[#5f755c] hover:bg-[#466048]
+               text-white flex items-center justify-center shadow-md">
+        &#8249;
+      </button>
+      <button aria-label="Suivant"
+        class="w-8 h-8 sm:w-10 sm:h-10 rounded bg-[#5f755c] hover:bg-[#466048]
+               text-white flex items-center justify-center shadow-md">
+        &#8250;
+      </button>
+    </div>
+  </div>
+
+  <!-- Auteur -->
+  <div
+    class="flex items-center mt-6 px-4 lg:ml-32 xl:ml-64">
+    <img src="assets/imgi_31_avatar-9-150x150.png"
+         alt="avatar"
+         class="rounded-full w-8 h-8 sm:w-10 sm:h-10">
+    <div class="ml-2">
+      <h4 class="text-gray-800 font-semibold text-sm sm:text-base">— Zahid R.</h4>
+      <p class="text-red-500 text-xs sm:text-sm">Nairobi</p>
+    </div>
+  </div>
+</section>
+
+  <!-- cardn -->
+  <section class="py-16 px-6 max-w-7xl mx-auto">
+  
+    <div class="text-center mb-12">
+      <p class="uppercase text-sm tracking-wide text-gray-500 mb-2">We Are In A Mission</p>
+      <h2 class="text-4xl font-bold">
+        <span class="text-black font-bold">Explor Our</span>
+
+        <span class="text-black  font-medium"> News & Updates</span>
+      </h2>
+    </div>
+
+    <!-- Cards -->
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <!-- Card 1 -->
+      <div class="bg-white shadow-md rounded-lg overflow-hidden">
+        <img src="./assets/explique.jpg" alt="News Image" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <div class="flex items-center text-sm text-gray-500 mb-2">
+            <span class="mr-4 flex items-center">
+              <svg class="w-4 h-4 mr-1 text-red-500" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 00-1-1H6zm1 3V3h6v2H7z" />
+              </svg>
+              May 14, 2025
+            </span>
+            <span class="flex items-center">
+              <svg class="w-4 h-4 mr-1 text-red-500" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M18 10c0 3.866-3.582 7-8 7s-8-3.134-8-7 3.582-7 8-7 8 3.134 8 7zM8.293 9.293a1 1 0 011.414 0L10 9.586l.293-.293a1 1 0 111.414 1.414L10 12.414l-1.707-1.707a1 1 0 010-1.414z" />
+              </svg>
+              0
+            </span>
+          </div>
+          <h3 class="text-lg font-semibold mb-2">Sees boom in younger volunteers following pandemic</h3>
+          <div class="flex items-center text-sm text-gray-600">
+            <img src="./assets/pp.png" alt="Author" class="w-6 h-6 rounded-full mr-2">
+            By Bearsthemes
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white shadow-md rounded-lg overflow-hidden">
+        <img src="./assets/imgi_170_sw-post-1-min-768x512.jpg" alt="News Image" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <div class="flex items-center text-sm text-gray-500 mb-2">
+            <span class="mr-4 flex items-center">
+              <svg class="w-4 h-4 mr-1 text-red-500" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 00-1-1H6zm1 3V3h6v2H7z" />
+              </svg>
+              May 11, 2025
+            </span>
+            <span class="flex items-center">
+              <svg class="w-4 h-4 mr-1 text-red-500" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M18 10c0 3.866-3.582 7-8 7s-8-3.134-8-7 3.582-7 8-7 8 3.134 8 7zM8.293 9.293a1 1 0 011.414 0L10 9.586l.293-.293a1 1 0 111.414 1.414L10 12.414l-1.707-1.707a1 1 0 010-1.414z" />
+              </svg>
+              0
+            </span>
+          </div>
+          <h3 class="text-lg font-semibold mb-2">Breaking Barriers: Empowering Women in Sports</h3>
+          <div class="flex items-center text-sm text-gray-600">
+            <img src="./assets/pp.png" alt="Author" class="w-6 h-6 rounded-full mr-2">
+            By Bearsthemes
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white shadow-md rounded-lg overflow-hidden">
+        <img src="./assets/giv.jpg" alt="News Image" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <div class="flex items-center text-sm text-gray-500 mb-2">
+            <span class="mr-4 flex items-center">
+              <svg class="w-4 h-4 mr-1 text-red-500" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 00-1-1H6zm1 3V3h6v2H7z" />
+              </svg>
+              May 03, 2025
+            </span>
+            <span class="flex items-center">
+              <svg class="w-4 h-4 mr-1 text-red-500" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M18 10c0 3.866-3.582 7-8 7s-8-3.134-8-7 3.582-7 8-7 8 3.134 8 7zM8.293 9.293a1 1 0 011.414 0L10 9.586l.293-.293a1 1 0 111.414 1.414L10 12.414l-1.707-1.707a1 1 0 010-1.414z" />
+              </svg>
+              0
+            </span>
+          </div>
+          <h3 class="text-lg font-semibold mb-2">Summit to focus on responsible use of AI in fundraising</h3>
+          <div class="flex items-center text-sm text-gray-600">
+            <img src="./assets/pp.png" alt="Author" class="w-6 h-6 rounded-full mr-2">
+            By Bearsthemes
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Button -->
+    <div class="text-center mt-10">
+      <button class="bg-green-700 hover:bg-green-800 text-white font-medium px-6 py-2 rounded">
+        MORE UPDATES
+      </button>
+    </div>
+  </section>
+    <!-- Newsletter -->
+
+  <section class="bg-green-50 py-12 px-6">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="text-2xl font-bold text-gray-800 mb-2">SUBSCRIBE</h2>
+      <p class="text-xl text-gray-600 mb-6">FOR NEWSLETTER</p>
+      <div class="flex flex-col sm:flex-row justify-center gap-4">
+        <input type="email" placeholder="Your email here..."
+          class="w-full sm:w-96 px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-400" />
+        <button class="bg-red-500 hover:bg-red-600 text-white font-semibold px-6 py-3 rounded-md">
+          SUBSCRIBE
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#5f755c] text-white py-12 px-6">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
+      
+      <div>
+        <h3 class="text-lg font-semibold mb-3">INFORMATION</h3>
+        <p class="text-sm mb-4 leading-relaxed">
+          Dedicated to making a difference, our NGO provides essential support, resources, and hope to vulnerable
+          communities around the world.
+        </p>
+        <a href="#" class="text-sm underline hover:text-gray-300">READ MORE</a>
+      </div>
+
+      
+      <div>
+        <h3 class="text-lg font-semibold mb-3">CONTACT US</h3>
+        <p class="text-sm leading-relaxed">Elliott Ave, Parkville VIC 3052,<br>Melbourne Canada</p>
+        <p class="text-sm mt-2">Phone: (+42) 348 952 11</p>
+        <p class="text-sm">Email: info@domain.com</p>
+        <button class="mt-4 bg-red-500 hover:bg-red-600 text-white text-sm font-semibold px-4 py-2 rounded">
+          CONTACT US
+        </button>
+      </div>
+
+      
+      <div>
+        <h3 class="text-lg font-semibold mb-3">QUICK LINKS</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:underline">Get Involved</a></li>
+          <li><a href="#" class="hover:underline">Donate Now</a></li>
+          <li><a href="#" class="hover:underline">Become a Volunteer</a></li>
+          <li><a href="#" class="hover:underline">Careers</a></li>
+          <li><a href="#" class="hover:underline">Site Map</a></li>
+        </ul>
+      </div>
+
+    
+      <div>
+        <h3 class="text-lg font-semibold mb-3">HIGHLIGHTS</h3>
+        <div class="grid grid-cols-3 gap-2">
+          <img src="./assets/f1.png" class="w-full h-16 object-cover rounded" alt="Highlight 1">
+          <img src="./assets/f2.png" class="w-full h-16 object-cover rounded" alt="Highlight 2">
+          <img src="./assets/f3.png" class="w-full h-16 object-cover rounded" alt="Highlight 3">
+          <img src="./assets/f4.png" class="w-full h-16 object-cover rounded" alt="Highlight 4">
+          <img src="./assets/f5.png" class="w-full h-16 object-cover rounded" alt="Highlight 5">
+          <img src="./assets/f10.png" class="w-full h-16 object-cover rounded" alt="Highlight 6">
+        </div>
+      </div>
+    </div>
+
+
+  </footer>
+  <!-- Bottom bar -->
+  <div class=" mx-auto flex flex-col md:flex-row items-center justify-between bg-[#466048] text-white text-sm">
+
+    
+    <p class="ml-64">
+      © All right reserved 2025 <span class="font-semibold">Alone</span>
+    </p>
+
+    
+    <a href="#"
+      class="flex items-center gap-2 bg-black text-white px-4 py-2 rounded-full text-sm hover:opacity-90 transition">
+      
+      <img src="assets/chario.svg" alt="">
+
+      
+      <span class="italic font-medium text-sm">Buy <span class="font-bold">Alone</span> on</span>
+
+      
+      <img src="./assets/envato.svg" alt="Envato" class="h-4">
+    </a>
+  </div>
+
+
+
+</body>
+
+</html>
